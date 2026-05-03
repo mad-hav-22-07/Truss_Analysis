@@ -1,0 +1,13 @@
+{
+  "name": "Simple 3-Member Cantilever",
+  "nodes": [
+    {"id": 1, "x": 0.0, "y": 0.0, "fx": 0.0, "fy": 0.0, "support": "pin"},
+    {"id": 2, "x": 0.0, "y": 3.0, "fx": 0.0, "fy": 0.0, "support": "roller-y"},
+    {"id": 3, "x": 4.0, "y": 0.0, "fx": 0.0, "fy": -50000.0, "support": "free"}
+  ],
+  "members": [
+    {"id": 1, "start": 1, "end": 3, "material": "Structural Steel (A36)", "section": "Hollow Circle ø100×6t mm"},
+    {"id": 2, "start": 2, "end": 3, "material": "Structural Steel (A36)", "section": "Hollow Circle ø100×6t mm"},
+    {"id": 3, "start": 1, "end": 2, "material": "Structural Steel (A36)", "section": "Hollow Circle ø60×4t mm"}
+  ]
+}
